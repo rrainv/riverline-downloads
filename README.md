@@ -30,7 +30,7 @@ Riverline is for study. Close it while you play for money. It comes as it is, wi
 
 ## Something is wrong?
 
-Tell the person who sent you here: what you did, what happened, what you expected. Settings can write a problem report to a file; send it along if you like.
+Write it on the [reports page](https://github.com/rrainv/riverline-downloads/issues) (needs a free GitHub account): what you did, what happened, what you expected. Everyone can read that page, so leave out names and anything private. In Review you can save a problem report to a file; it holds the hand and the answer, so look at it before you attach it. To write privately, mail qmuot8gho@mozmail.com.
 
 ---
 
@@ -50,7 +50,7 @@ Tell the person who sent you here: what you did, what happened, what you expecte
 
 **Честная игра:** закрывайте Riverline, когда играете на деньги. Приложение предоставляется как есть, без гарантий, и не обещает выигрыша.
 
-**Что-то не так?** Напишите тому, кто дал вам ссылку: что вы сделали, что произошло и чего вы ожидали.
+**Что-то не так?** Напишите на [странице отчётов](https://github.com/rrainv/riverline-downloads/issues) (нужен бесплатный аккаунт GitHub): что вы сделали, что произошло и чего вы ожидали. Её видят все, поэтому не указывайте имена и ничего личного. Написать лично: qmuot8gho@mozmail.com.
 
 ---
 
@@ -72,6 +72,6 @@ Tell the person who sent you here: what you did, what happened, what you expecte
 
 **משחק הוגן:** סגרו את Riverline כשאתם משחקים בכסף. האפליקציה ניתנת כמות שהיא, ללא אחריות, ואינה מבטיחה רווח.
 
-**משהו לא בסדר?** כתבו למי ששלח לכם את הקישור: מה עשיתם, מה קרה ולמה ציפיתם.
+**משהו לא בסדר?** כתבו ב[דף הדיווחים](https://github.com/rrainv/riverline-downloads/issues) (צריך חשבון GitHub חינמי): מה עשיתם, מה קרה ולמה ציפיתם. כולם רואים את הדף, אז בלי שמות ובלי פרטים אישיים. לפנייה פרטית: qmuot8gho@mozmail.com
 
 </div>
